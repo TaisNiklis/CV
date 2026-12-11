@@ -1,9 +1,6 @@
 # CV
 
-Online CV of **Taisiia Silkina**, Senior Product Designer / UX/UI Designer.
+The CV of **Taisiia Silkina** now lives on the portfolio site: https://taisniklis.github.io/Portfolio/cv/
+(source: `src/pages/cv.astro` in the Portfolio repo, with a downloadable PDF rendered on deploy).
 
-- `index.html`: the CV page
-- `styles.css`: styles, including the print (A4 PDF) version
-- `assets/photo.jpg`: profile photo
-
-To get a PDF, open the page and click **Download PDF** (or press `Ctrl/Cmd + P` → *Save as PDF*).
+This repo only keeps the old address https://taisniklis.github.io/CV/ working: `index.html` redirects to the new page.
